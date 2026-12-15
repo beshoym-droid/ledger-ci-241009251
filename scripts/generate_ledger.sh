@@ -2,7 +2,7 @@
 
 target_dir="${1:-batches}"
 maintainer_id="241009251"
-high_value_limit=999
+high_value_limit=550
 
 if [[ ! -d "$target_dir" ]]; then
     echo "[ERROR] Directory does not exist: $target_dir" >&2
